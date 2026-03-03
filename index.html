@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Prediction App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="Enter Location Name" spellcheck="false">
+            <button id="searchBtn">
+                <img src="img/search.png" alt="Search">
+            </button>
+        </div>
+
+        <p class="error">Invalid city name</p>
+
+        <div class="weather">
+            <div class="main-info">
+                <img src="img/rain.png" class="weather-icon" alt="">
+                <h1 class="temp">22°C</h1>
+                <h2 class="city">New York</h2>
+            </div>
+
+            <div class="details">
+                <div class="col">
+                    <img src="img/humidity.png" alt="">
+                    <p class="humidity">50%</p>
+                </div>
+
+                <div class="col">
+                    <img src="img/wind.png" alt="">
+                    <p class="wind">15 km/h</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="backBtn">Back</button>
+            <button id="refreshBtn">Refresh</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
